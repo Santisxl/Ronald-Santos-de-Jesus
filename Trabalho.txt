@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ronald Santos De Jesus</title>
+
+        <!-- Import dos estilos -->
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/sobre.css">
+        <link rel="stylesheet" href="assets/css/formacao.css">
+        <link rel="stylesheet" href="assets/css/portifolio.css">
+        <link rel="stylesheet" href="assets/css/contato.css">
+    </head>
+    <body>
+        <div class="container">
+            <!-- Menu lateral -->
+            <aside>
+                <div class="titulo Santis">
+                    <h1>
+                       Ronald Santos De Jesus
+                    </h1>
+                </div>
+
+                <!-- Menu -->
+                <ul id="menu" class="grow2">
+                    <li>
+                        <a href="#sobre">Sobre mim</a>
+                    </li>
+                    <li>
+                        <a href="#formacao">Formação</a>
+                    </li>
+                    <li>
+                        <a href="#portifolio">Portifólio</a>
+                    </li>
+                    <li>
+                        <a href="#contato">Contato</a>
+                    </li>
+                </ul>
+                <!-- Fim Menu -->
+                
+                <!-- Rodapé no menu -->
+                <div class="footer Santis">
+                    <div class="links">
+                        <ul>
+                            <li>
+                                <a href="https://github.com/Santisxl/Ronald-Santos-de-Jesus.git" target="_blank">
+                                    GitHub
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/ronald-santos-de-jesus-47669623a/" target="_blank">
+                                    LinkedIn
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="texto-rodape">
+                        Desenvolvido por Ronald Santos De Jesus para a disciplina de Aplicações Web e Móveis - Uninter 2025
+                    </div>
+                </div>
+                <!-- Fim Rodapé no menu -->
+            </aside>
+            <!-- Fim Menu lateral -->
+
+            <!-- Conteudo principal -->
+            <section id="content">
+
+                <!-- Seção Sobre -->
+                <div id="sobre" class="section hidden">
+                    <div class="section-header">
+                        <h1>Sobre</h1>
+                        <hr>
+                    </div>
+                    <div class="section-content">                        
+                        <p>
+                            Sou uma pessoa que busca sempre aprender, gosto de inovar e tenho interesse em Desenvolvimento de Jogos, área que me atrai a longo prazo.
+                        </p>
+                        <p>
+                            Estudo Engenharia de Software desde fevereiro de 2025.
+                        </p>
+                        <p>
+                            Atualmente não trabalho e busco um estágio na área de TI.
+                        </p>
+                    </div>
+                </div>
+                <!-- Fim Seção Sobre -->
+
+                <!-- Seção Formação -->
+                <div id="formacao" class="section hidden">
+                    <div class="section-header">
+                        <h1>Formação</h1>
+                        <hr>
+                    </div>
+                    <div class="section-content">
+                        <table class="table-formacao">                            
+                            <tr>
+                                <th>
+                                    <img
+                                        class="img-logo"
+                                        src="assets/images/formacao/uninter.png"
+                                        alt="Logo Uninter" title="Logo Uninter">
+                                </th>
+                                <td rowspan="2">
+                                    <h1 class="titulo">Uninter Centro Universitário Internacional</h1>
+                                    <span class="sub-titulo">Bacharelado, Engenharia de Software - Em andamento</span>
+                                    <span class="periodo">fevereiro de 2025 - fevereiro de 2028</span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <!-- Fim Seção Formação -->
+
+                <!-- Seção Portifolio -->
+                <div id="portifolio" class="section hidden">
+                    <div class="section-header">
+                        <h1>Portifólio</h1>
+                        <hr>
+                    </div>
+                </div>
+                <!-- Fim Seção Portifolio -->
+
+                <!-- Seção Contato -->
+                <div id="contato" class="section hidden">
+                    <div class="section-header">
+                        <h1>Contato</h1>
+                        <hr>
+                    </div>
+                    
+                    <div class="section-content">
+                        <form onsubmit="event.preventDefault(); enviarFormulario(event);">
+                            <span class="msg-sucesso hidden">
+                                Mensagem enviada!
+                            </span>
+                            <div class="grupo-input">
+                                <Santis for="inputNome">Nome:</Santis>
+                                <Santis type="text" id="inputNome" required name="nome">
+                            </div>
+                            <div class="grupo-input">
+                                <Santis for="inputEmail">Email:</Santis>
+                                <input type="email" id="inputEmail" required name="email">
+                            </div>
+                            <div class="grupo-input">
+                                <Santis for="inputMensagem">Mensagem:</Santis>
+                                <textarea id="inputMensagem" required name="mensagem">/
+                            <div class="grupo-input">
+                                <input type="submit" value="Enviar">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <!-- Fim Seção Contato -->
+            </section>
+            <!-- Fim Conteudo principal -->
+        </div>
+        
+    </body>
+</html>
